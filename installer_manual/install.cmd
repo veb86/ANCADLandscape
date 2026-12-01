@@ -25,7 +25,7 @@ if errorlevel 8 (
 echo.
 echo Готово.
 echo   AutoCAD 2020-2024: %TARGET%
-echo   Запустите AutoCAD и выполните команду BUILDTIN.
+echo   Запустите AutoCAD и выполните команду BUILDTIN или BUILDPROFILE.
 echo Подробности - в файле INSTALL.md.
 pause
 exit /b 0

@@ -16,9 +16,9 @@
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <!-- Копировать сборки NuGet-пакетов (DelaunatorSharp.dll) в выходную папку (Copy Local = True). -->
     <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <Product>ANCADLandscape</Product>
-    <Description>Построение TIN-поверхности (SubDMesh) по высотным отметкам в AutoCAD 2020–2024.</Description>
+    <Description>Построение TIN-поверхности (SubDMesh) по высотным отметкам и профиля высот по трассе в AutoCAD 2020–2024.</Description>
   </PropertyGroup>
 
   <ItemGroup>

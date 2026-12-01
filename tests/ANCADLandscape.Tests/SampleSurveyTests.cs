@@ -46,7 +46,7 @@ namespace ANCADLandscape.Tests
             Assert.Equal(unlimited.TriangleCount, limited.TriangleCount + limited.FilteredLongEdgeTriangleCount);
         }
 
-        private static List<SurveyPoint> LoadSample()
+        internal static List<SurveyPoint> LoadSample()
         {
             string path = Path.Combine(AppContext.BaseDirectory, "Data", "sample-survey-points.csv");
             return File.ReadAllLines(path)

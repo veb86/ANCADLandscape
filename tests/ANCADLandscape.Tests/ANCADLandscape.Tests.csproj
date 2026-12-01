@@ -2,7 +2,7 @@
 
   <!--
     Модульные тесты вычислительной части плагина (парсинг высот, дедупликация, триангуляция,
-    фильтрация длинных рёбер). Эта логика не зависит от API AutoCAD, поэтому исходные файлы
+    фильтрация длинных рёбер, расчёт и раскладка профиля высот). Эта логика не зависит от API AutoCAD, поэтому исходные файлы
     подключаются ссылками и тесты запускаются на любой ОС без установленного AutoCAD.
   -->
   <PropertyGroup>
@@ -18,6 +18,8 @@
     <Compile Include="..\..\src\ANCADLandscape\Core\*.cs" Link="Linked\Core\%(Filename)%(Extension)" />
     <Compile Include="..\..\src\ANCADLandscape\Extractors\ElevationParser.cs" Link="Linked\Extractors\ElevationParser.cs" />
     <Compile Include="..\..\src\ANCADLandscape\TinSurfaceBuilder.cs" Link="Linked\TinSurfaceBuilder.cs" />
+    <Compile Include="..\..\src\ANCADLandscape\ProfileCalculator.cs" Link="Linked\ProfileCalculator.cs" />
+    <Compile Include="..\..\src\ANCADLandscape\ProfileDrawer.Layout.cs" Link="Linked\ProfileDrawer.Layout.cs" />
   </ItemGroup>
 
   <ItemGroup>

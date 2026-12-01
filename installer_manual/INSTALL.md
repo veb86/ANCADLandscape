@@ -64,7 +64,7 @@ AutoCAD автоматически загружает пакеты из папк
    %APPDATA%\Autodesk\ApplicationPlugins\ANCADLandscape.bundle\...
    ```
 
-3. Введите `BUILDTIN` в командной строке AutoCAD.
+3. Введите `BUILDTIN` (или `BUILDPROFILE`) в командной строке AutoCAD.
 
 Если плагин не загрузился автоматически, выполните `NETLOAD` и выберите
 `%APPDATA%\Autodesk\ApplicationPlugins\ANCADLandscape.bundle\Contents\AutoCAD2020-2024\ANCADLandscape.dll`.
@@ -74,6 +74,7 @@ AutoCAD автоматически загружает пакеты из папк
 | Команда | Назначение |
 | --- | --- |
 | `BUILDTIN` | построение TIN-поверхности (`SubDMesh`) по высотным отметкам `TEXT` / `MTEXT` |
+| `BUILDPROFILE` | построение профиля высот поверхности (`SubDMesh`) вдоль трассы (`LINE` / `LWPOLYLINE` / `3DPOLY`) |
 
 Подробное описание — в [README проекта](https://github.com/veb86/ANCADLandscape#readme).
 
